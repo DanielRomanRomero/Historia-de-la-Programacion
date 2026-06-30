@@ -6,7 +6,6 @@ desde sus orígenes hasta la actualidad.
 ## Tecnologías
 - HTML5
 - CSS3
-- JavaScript vanilla
 
 ## Demo
 [Ver demo en vivo] -- Trabajando en ello --
